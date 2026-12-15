@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10164f">
+<title>BHARAT ONE | भारत की हर जरूरत</title>
+<style>
+:root{--navy:#10164f;--blue:#2855ff;--cyan:#00d9ff;--saffron:#ff9d24;--pink:#ff3cac;--purple:#784bff;--ink:#172044;--muted:#66708d;--glass:rgba(255,255,255,.88)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:linear-gradient(135deg,#fff7e9 0%,#eef4ff 45%,#f9eaff 100%);min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.32;background-image:radial-gradient(#fff 1.5px,transparent 1.5px);background-size:24px 24px;z-index:-1}
+header{background:linear-gradient(110deg,#10164f,#263fd1 55%,#8d39c9);color:white;padding:18px clamp(16px,4vw,52px) 28px;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;right:-80px;top:-190px;background:linear-gradient(135deg,#ff9d24aa,#ff3cac88);filter:blur(5px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;z-index:1;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:clamp(22px,4vw,32px);letter-spacing:.5px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#ff9d24,#fff 48%,#20bd70);display:grid;place-items:center;color:#172052;font-size:24px;box-shadow:0 5px 25px #0004}
+select,.search{border:1px solid #ffffff55;border-radius:14px;padding:11px 13px;background:#ffffffed;color:#172044;font:inherit;outline:none}
+.hero{position:relative;z-index:1;padding:34px 0 10px;max-width:850px}.eyebrow{display:inline-block;padding:6px 12px;border:1px solid #ffffff66;border-radius:30px;background:#ffffff19;font-size:13px}.hero h1{font-size:clamp(32px,7vw,58px);line-height:1.12;margin:14px 0 10px}.shine{background:linear-gradient(90deg,#fff,#ffe09b,#83f5ff,#fff);background-size:250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:glow 5s linear infinite}@keyframes glow{to{background-position:250% center}}.hero p{color:#e7eaff;font-size:clamp(14px,2vw,18px);max-width:620px;line-height:1.7}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:13px;padding:12px 18px;font-weight:800;font-size:14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.primary{background:linear-gradient(100deg,#ff9d24,#ffcf54);color:#2b2450;box-shadow:0 7px 20px #ff9d2440}.secondary{background:#ffffff20;color:#fff;border:1px solid #ffffff70}
+main{max-width:1180px;margin:auto;padding:25px clamp(14px,3vw,28px) 50px}.notice{background:#fff;border-left:5px solid var(--saffron);border-radius:12px;padding:13px 15px;box-shadow:0 6px 22px #18245b0d;font-size:13px;color:#505a78;margin-bottom:23px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin:25px 0 15px}.section-head h2{margin:0;font-size:clamp(22px,4vw,30px);color:#18215d}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:17px}.search{flex:1;min-width:210px;border:1px solid #dfe4f5;box-shadow:0 4px 15px #19265b0b}.filter{border:1px solid #dfe4f5;border-radius:14px;background:#fff;padding:10px 13px;color:#28315c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:15px}
+.card{background:var(--glass);border:1px solid #fff;border-radius:19px;padding:18px;box-shadow:0 10px 28px #1d2b6810;backdrop-filter:blur(12px);transition:.22s;position:relative;overflow:hidden}.card:before{content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-48px;top:-55px;background:var(--accent,#dbe4ff);opacity:.42}.card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #24326b20}.emoji{width:48px;height:48px;border-radius:15px;background:var(--accent,#e7ebff);display:grid;place-items:center;font-size:25px;margin-bottom:13px}.card h3{margin:0 0 6px;font-size:17px}.card p{font-size:13px;color:var(--muted);line-height:1.55;min-height:40px;margin:0 0 14px}.card a{color:#3152d9;font-weight:800;text-decoration:none;font-size:13px}.card a:hover{text-decoration:underline}
+.panel{margin-top:30px;background:linear-gradient(120deg,#171d62,#3347c5 65%,#7b39b9);color:white;border-radius:22px;padding:22px;box-shadow:0 14px 35px #1d2b6840}.panel h2{margin:0 0 5px}.panel p{color:#e2e7ff;font-size:13px}.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:13px;margin-top:15px}.calc{background:#ffffff15;border:1px solid #ffffff30;border-radius:15px;padding:15px}.calc h3{font-size:15px;margin:0 0 10px}.calc input{width:100%;padding:10px;border:0;border-radius:9px;margin:4px 0 8px;font:inherit}.calc button{background:#ffbd48;color:#24204d;border:0;border-radius:9px;padding:9px 12px;font-weight:800;cursor:pointer}.result{font-size:13px;color:#fff;margin-top:8px;min-height:20px}
+footer{background:#10164f;color:#dce2ff;padding:25px 16px;text-align:center;font-size:13px}footer a{color:#ffd17b;font-weight:800;text-decoration:none}.creator{margin-top:9px;color:#fff;font-weight:800}.empty{display:none;text-align:center;padding:25px;color:#6c7390}
+@media(max-width:560px){.hero{padding-top:25px}.hero-actions .btn{flex:1}.top select{max-width:100%}.card p{min-height:0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="brand"><div class="logo">🇮🇳</div><span>BHARAT <span style="color:#ffd17b">ONE</span></span></div>
+  <select id="language" aria-label="भाषा चुनें">
+   <option>हिन्दी</option><option>English</option><option>অসমীয়া</option><optionবাংলা>বাংলা</option><option>बोडो</option><option>डोगरी</option><option>ગુજરાતી</option><option>ಕನ್ನಡ</option><option>ಕಶ್ಮೀರಿ</option><option>कोंकणी</option><option>मैथिली</option><option>മലയാളം</option><option>मणिपुरी</option><option>मराठी</option><option>नेपाली</option><option>ଓଡ଼ିଆ</option><option>ਪੰਜਾਬੀ</option><option>संस्कृतम्</option><option>سنڌي</option><option>தமிழ்</option><option>తెలుగు</option><option>اردو</option>
+  </select>
+ </div>
+ <div class="hero">
+  <span class="eyebrow">✨ एक डिजिटल भारत • अनेक सुविधाएँ</span>
+  <h1><span class="shine">भारत की हर जरूरत,</span><br>एक ही जगह।</h1>
+  <p>पढ़ाई, नौकरी, किसान सहायता, सरकारी जानकारी और रोज़मर्रा के डिजिटल टूल्स — BHARAT ONE पर आपका स्वागत है।</p>
+  <div class="hero-actions"><a class="btn primary" href="#departments">सुविधाएँ देखें ↓</a><a class="btn secondary" href="https://youtube.com/@gsp-ff7?si=G71xumpS3ehgnept" target="_blank" rel="noopener">▶ GSP YouTube</a></div>
+ </div>
+</header>
+<main>
+ <div class="notice">📌 <b>जरूरी सूचना:</b> BHARAT ONE एक स्वतंत्र जानकारी पोर्टल है, सरकारी वेबसाइट नहीं। किसी भी आवेदन, फीस या दस्तावेज़ से पहले संबंधित आधिकारिक वेबसाइट पर जानकारी जाँचें।</div>
+ <section id="departments">
+  <div class="section-head"><div><h2>🌈 भारत वन सुविधाएँ</h2><p>अपनी जरूरत की सुविधा खोजें और खोलें।</p></div></div>
+  <div class="tools"><input class="search" id="search" placeholder="🔎 सुविधा खोजें जैसे पढ़ाई, नौकरी, मौसम..." aria-label="सुविधा खोजें"><select class="filter" id="category"><option value="all">सभी विभाग</option><option value="study">पढ़ाई</option><option value="work">काम और बिज़नेस</option><option value="daily">रोज़मर्रा</option><option value="digital">डिजिटल सहायता</option></select></div>
+  <div class="grid" id="cards">
+   <article class="card" data-cat="study"><div class="emoji" style="--accent:#dfe8ff">📚</div><h3>Student Help</h3><p>पढ़ाई, परीक्षा और शैक्षणिक संसाधनों की जानकारी।</p><a href="https://www.ncert.nic.in/" target="_blank" rel="noopener">NCERT वेबसाइट खोलें ↗</a></article>
+   <article class="card" data-cat="work"><div class="emoji" style="--accent:#ffe8d2">💼</div><h3>Job Finder</h3><p>सरकारी नौकरी और भर्ती की आधिकारिक जानकारी।</p><a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">National Career Service ↗</a></article>
+   <article class="card" data-cat="work"><div class="emoji" style="--accent:#e0f8e9">🌾</div><h3>Farmer Help</h3><p>किसान योजनाएँ, खेती और कृषि सेवाएँ।</p><a href="https://agriwelfare.gov.in/" target="_blank" rel="noopener">कृषि मंत्रालय ↗</a></article>
+   <article class="card" data-cat="digital"><div class="emoji" style="--accent:#f0e4ff">🪪</div><h3>Document Help</h3><p>आधार, पैन और जरूरी दस्तावेज़ों के आधिकारिक पोर्टल।</p><a href="https://uidai.gov.in/" target="_blank" rel="noopener">UIDAI ↗</a></article>
+   <article class="card" data-cat="daily"><div class="emoji" style="--accent:#fff4cf">🧮</div><h3>Free Calculators</h3><p>प्रतिशत, उम्र और EMI की आसान गणना।</p><a href="#calculators">कैलकुलेटर इस्तेमाल करें ↓</a></article>
+   <article class="card" data-cat="daily"><div class="emoji" style="--accent:#dff6ff">🌤️</div><h3>Weather Help</h3><p>अपने शहर का मौसम और मौसम चेतावनी देखें।</p><a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">IMD मौसम ↗</a></article>
+   <article class="card" data-cat="daily"><div class="emoji" style="--accent:#ffe2ed">🛍️</div><h3>Price Compare</h3><p>खरीदने से पहले अलग-अलग दुकानों पर कीमत जाँचें।</p><a href="https://www.google.com/search?tbm=shop" target="_blank" rel="noopener">प्रोडक्ट कीमत खोजें ↗</a></article>
+   <article class="card" data-cat="digital"><div class="emoji" style="--accent:#e4e7ff">💻</div><h3>Digital Help</h3><p>डिजिटल सेवाओं और ऑनलाइन सुरक्षा की जानकारी।</p><a href="https://www.digitalindia.gov.in/" target="_blank" rel="noopener">Digital India ↗</a></article>
+   <article class="card" data-cat="daily"><div class="emoji" style="--accent:#e2f8f0">🏠</div><h3>Daily Life Help</h3><p>रोज़मर्रा की उपयोगी सरकारी और नागरिक सेवाएँ।</p><a href="https://www.india.gov.in/" target="_blank" rel="noopener">National Portal ↗</a></article>
+   <article class="card" data-cat="digital"><div class="emoji" style="--accent:#f1e5ff">🌐</div><h3>Language Translator</h3><p>अलग-अलग भाषाओं में अनुवाद के लिए टूल।</p><a href="https://translate.google.com/" target="_blank" rel="noopener">Translator खोलें ↗</a></article>
+   <article class="card" data-cat="daily"><div class="emoji" style="--accent:#e0f2ff">🚆</div><h3>Travel Help</h3><p>रेल यात्रा और टिकट की आधिकारिक जानकारी।</p><a href="https://www.irctc.co.in/" target="_blank" rel="noopener">IRCTC ↗</a></article>
+   <article class="card" data-cat="work"><div class="emoji" style="--accent:#ffebdc">📝</div><h3>Resume Maker</h3><p>अपना रिज़्यूमे तैयार करें और PDF में सेव करें।</p><a href="https://www.canva.com/resumes/templates/" target="_blank" rel="noopener">Resume templates ↗</a></article>
+   <article class="card" data-cat="digital"><div class="emoji" style="--accent:#e7e7ff">📢</div><h3>Complaint Guide</h3><p>उपभोक्ता शिकायत दर्ज करने की जानकारी।</p><a href="https://consumerhelpline.gov.in/" target="_blank" rel="noopener">Consumer Helpline ↗</a></article>
+   <article class="card" data-cat="work"><div class="emoji" style="--accent:#e0f7e9">🚀</div><h3>Business Help</h3><p>छोटे कारोबार और उद्यम शुरू करने के संसाधन।</p><a href="https://www.udyamregistration.gov.in/" target="_blank" rel="noopener">Udyam Registration ↗</a></article>
+   <article class="card" data-cat="study"><div class="emoji" style="--accent:#fff0c9">🎓</div><h3>Skill Learning</h3><p>नई स्किल सीखने के लिए ऑनलाइन कोर्स।</p><a href="https://www.skillindiadigital.gov.in/" target="_blank" rel="noopener">Skill India Digital ↗</a></article>
+  </div>
+  <div class="empty" id="empty">इस नाम से कोई सुविधा नहीं मिली। दूसरा शब्द खोजें।</div>
+ </section>
+ <section class="panel" id="calculators">
+  <h2>🧮 छोटे-छोटे Free Calculators</h2><p>गणना अपने डिवाइस पर होती है।</p>
+  <div class="calc-grid">
+   <div class="calc"><h3>📊 प्रतिशत निकालें</h3><input id="obtained" type="number" placeholder="प्राप्त अंक"><input id="total" type="number" placeholder="कुल अंक"><button onclick="percentage()">गणना करें</button><div class="result" id="percentResult"></div></div>
+   <div class="calc"><h3>🎂 उम्र निकालें</h3><input id="birth" type="date"><button onclick="age()">उम्र निकालें</button><div class="result" id="ageResult"></div></div>
+   <div class="calc"><h3>💳 EMI का अनुमान</h3><input id="principal" type="number" placeholder="लोन राशि (₹)"><input id="rate" type="number" placeholder="सालाना ब्याज (%)"><input id="months" type="number" placeholder="अवधि (महीने)"><button onclick="emi()">EMI निकालें</button><div class="result" id="emiResult"></div></div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div>🇮🇳 BHARAT ONE — भारत की हर जरूरत, एक ही जगह।</div>
+ <div class="creator">Created with ✨ by GSP</div>
+ <div style="margin-top:8px"><a href="https://youtube.com/@gsp-ff7?si=G71xumpS3ehgnept" target="_blank" rel="noopener">YouTube: @gsp-ff7</a></div>
+ <div style="margin-top:10px;color:#aeb8e8">यह एक शुरुआती पोर्टल है। कुछ सेवाएँ बाहरी वेबसाइट पर खुलती हैं।</div>
+</footer>
+<script>
+const searchBox=document.getElementById('search'), category=document.getElementById('category'), cards=[...document.querySelectorAll('.card')];
+function filterCards(){const q=searchBox.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(c=>{const matchText=c.innerText.toLocaleLowerCase().includes(q);const matchCat=category.value==='all'||c.dataset.cat===category.value;c.style.display=matchText&&matchCat?'':'none';if(matchText&&matchCat)shown++});document.getElementById('empty').style.display=shown?'none':'block'}
+searchBox.addEventListener('input',filterCards);category.addEventListener('change',filterCards);
+function percentage(){let a=Number(document.getElementById('obtained').value),b=Number(document.getElementById('total').value);document.getElementById('percentResult').textContent=(!b||b<0||a<0)?'कृपया सही अंक भरें।':(a/b*100).toFixed(2)+'%';}
+function age(){let v=document.getElementById('birth').value;if(!v){document.getElementById('ageResult').textContent='जन्मतिथि चुनें।';return}let d=new Date(v+'T00:00:00'),n=new Date();if(d>n){document.getElementById('ageResult').textContent='जन्मतिथि भविष्य की नहीं हो सकती।';return}let y=n.getFullYear()-d.getFullYear(),m=n.getMonth()-d.getMonth(),day=n.getDate()-d.getDate();if(day<0){m--;day+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}document.getElementById('ageResult').textContent=`${y} साल, ${m} महीने, ${day} दिन`;}
+function emi(){let p=Number(document.getElementById('principal').value),r=Number(document.getElementById('rate').value)/1200,n=Number(document.getElementById('months').value);if(p<=0||n<=0||r<0){document.getElementById('emiResult').textContent='कृपया सही जानकारी भरें।';return}let e=r===0?p/n:p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);document.getElementById('emiResult').textContent='अनुमानित मासिक EMI: ₹'+e.toLocaleString('en-IN',{maximumFractionDigits:2});}
+</script>
+</body>
+</html>
